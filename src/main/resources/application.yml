@@ -1,0 +1,25 @@
+server:
+  port: 8081
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: work-hour-time
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+    serialization:
+      write-dates-as-timestamps: false
+
+logging:
+  level:
+    com.workhour: DEBUG
+    org.springframework.web: DEBUG
+
+# 自定义配置
+app:
+  data:
+    storage-path: ./data
+    backup-enabled: true
+    backup-interval: 24h
